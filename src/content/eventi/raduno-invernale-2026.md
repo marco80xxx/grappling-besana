@@ -33,10 +33,19 @@ draft: false
 
 Sabato 12 dicembre il tatami è stato tutto nostro: al posto dell'**Open Mat** c'è stato il **Raduno Invernale**, una giornata dedicata agli iscritti di Grappling Besana.
 
-## Com'è andata
+## I seminari
 
-Si è partiti con i **seminari interni**, tenuti da atleti e istruttori del team.
+Ad aprire il raduno sono stati i **seminari interni**, tenuti da **Fabio**, **Alessio** e **Stefano**.
 
-Poi è stata la volta del **Torneo delle Cinture Bianche**, la competizione interna riservata alle cinture bianche del team.
+## Il Torneo delle Cinture Bianche
+
+A seguire, spazio alla competizione interna con il **Torneo delle Cinture Bianche**, riservato alle cinture bianche del team e diviso in due categorie di peso:
+
+- **Sopra i 70 kg**: vittoria di **Mattia Viganò**
+- **Sotto i 70 kg**: vittoria di **Federico Fasan**
+
+A **Mattia Viganò** è andato anche il premio per la **miglior submission del giorno**: uno short custom Grappling Besana.
+
+## Pranzo di squadra
 
 Chiusura come da tradizione con il **pranzo di squadra**.
