@@ -1,7 +1,7 @@
 ---
 title: "Raduno Invernale"
 subtitle: "Seminari interni, Torneo delle Cinture Bianche e pranzo di squadra"
-description: "Sabato 12 dicembre l'Open Mat lascia il posto al Raduno Invernale di Grappling Besana: seminari interni, Torneo delle Cinture Bianche e pranzo di squadra. Riservato agli iscritti."
+description: "Sabato 12 dicembre il Raduno Invernale di Grappling Besana ha preso il posto dell'Open Mat: seminari interni, Torneo delle Cinture Bianche e pranzo di squadra."
 startDate: "2026-12-12T10:30:00+01:00"
 endDate: "2026-12-12T15:30:00+01:00"
 venue:
@@ -28,16 +28,12 @@ flyer:
 draft: false
 ---
 
-Sabato 12 dicembre il tatami è tutto nostro: l'**Open Mat** di quel giorno è **annullato** e al suo posto c'è il **Raduno Invernale**, una mattinata dedicata solo agli iscritti di Grappling Besana.
+Sabato 12 dicembre il tatami è stato tutto nostro: al posto dell'**Open Mat** c'è stato il **Raduno Invernale**, una giornata dedicata agli iscritti di Grappling Besana.
 
-## Come si svolge
+## Com'è andata
 
-Si parte alle **10:30** con i **seminari interni**, tenuti da atleti e istruttori del team.
+Si è partiti con i **seminari interni**, tenuti da atleti e istruttori del team.
 
-Alle **12:30** si passa al **Torneo delle Cinture Bianche**, la competizione interna riservata alle cinture bianche del team.
+Poi è stata la volta del **Torneo delle Cinture Bianche**, la competizione interna riservata alle cinture bianche del team.
 
-Alle **13:30** si chiude come da tradizione con il **pranzo di squadra**.
-
-## Chi può partecipare
-
-Il raduno è riservato agli iscritti. Gli atleti di altre palestre che frequentano l'Open Mat del sabato: ci vediamo al prossimo!
+Chiusura come da tradizione con il **pranzo di squadra**.
