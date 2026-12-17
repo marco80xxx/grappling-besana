@@ -21,7 +21,10 @@ bookingRequired: false
 notice: "Evento riservato agli iscritti di Grappling Besana. L'Open Mat di sabato 12 dicembre è annullato."
 image:
   url: "/images/eventi/raduno-invernale-2026-card.jpg"
-  alt: "Grafica del Raduno Invernale di Grappling Besana: sabato 12 dicembre, seminari interni alle 10:30, Torneo delle Cinture Bianche alle 12:30, pranzo di squadra alle 13:30"
+  alt: "Gruppo di atleti di Grappling Besana al Raduno Invernale di sabato 12 dicembre"
+poster:
+  url: "/images/eventi/raduno-invernale-2026-group.jpg"
+  alt: "Foto di gruppo al Raduno Invernale di Grappling Besana: atleti in piedi e in ginocchio sul tatami"
 flyer:
   url: "/images/eventi/raduno-invernale-2026-locandina.jpg"
   alt: "Locandina del Raduno Invernale di Grappling Besana, sabato 12 dicembre: Open Mat annullato, evento riservato agli iscritti"
